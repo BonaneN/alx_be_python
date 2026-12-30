@@ -1,5 +1,7 @@
 from library_management import Book, Library
 
+import utils.transport
+import utils.session
 def main():
     # Setup a small library
     library = Library()
